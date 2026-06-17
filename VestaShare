@@ -1,0 +1,46 @@
+Act as an expert frontend product designer, Web3 developer, and system architect. Build a highly modern, sleek application called "VestaShare" designed to run seamlessly inside the Pi Browser as a Pi Network Ecosystem App.
+
+### 1. Business Identity & Short Description:
+- **Name:** VestaShare
+- **Description:** An AI-autonomous marketplace for fractional investing in real-world assets using Pi Coin.
+
+### 2. Legal Transparency Footer/Modals:
+Embed accessible links or pop-ups in the footer of the application for the following legal documents using this text:
+- **Privacy Policy:** VestaShare minimizes data collection. We only authenticate your public Pi Network username via the official Pi SDK and track on-chain transaction hashes to update your portfolio. We do not collect personal emails, phone numbers, or private keys. All data is managed algorithmically by the AI Admin; no humans have access to user data records.
+- **Terms of Service:** By using VestaShare, you accept that this platform is a 100% AI-administered application dashboard. All asset curations, yield calculations, and payout allocations are executed via automated code blocks. All transactions are conducted exclusively in Pi Coin (π) or Test-Pi. Content displayed does not constitute traditional financial advice.
+
+### 3. Core Pi Network Specific Integrations:
+- **Pi SDK Authentication:** Instead of standard Web3 crypto wallets, simulate an initialization of the native Pi Browser SDK (`window.Pi.init()`). Provide an "Authenticate with Pi Network" button in the navigation bar. Once clicked, it simulates reading the Pioneer's verified username (e.g., @pioneer123) and displays it alongside a simulated Pi balance.
+- **Pi Payment Protocol:** All fractional assets are priced in Pi Coin (π). The investment checkout process must simulate triggering the native `Pi.createPayment()` script, opening a realistic Pi Wallet transaction approval window overlay.
+
+### 4. Application Pages & Structure:
+
+#### Tab A: Explore Marketplace (Home)
+- A clean, modern dashboard layout showcasing a grid of real-world assets (RWAs) curated entirely by the AI Admin.
+- Asset Card Examples: "Premium Student Housing Token", "Sustainable Cocoa Farm Yield", "Solar Energy Grid Array".
+- Each card must display: A high-quality placeholder image, Title, Asset Type, Target Yield (APY %), an active Funding Progress Bar, an "AI Curated" badge, and the price per fraction (e.g., "50 π / Share").
+- Filter buttons at the top: All, Real Estate, Agriculture, Green Energy.
+
+#### Tab B: Asset Detail View
+- Triggered when clicking an asset card. Deep dive view displaying: Total Valuation, Price Per Share (in Pi), Projected Annual Return (APY %), and Remaining Shares.
+- Right-hand Interactive Investment Calculator: Input box for "Amount of Pi to Invest (π)", dynamically outputting the calculated "Shares to Receive" and "Estimated Autonomous Monthly Pi Payout".
+- A prominent, styled primary action button: "Invest Now via Pi Wallet".
+
+#### Tab C: Pioneer Portfolio & Viral Payout Loop
+- Financial tracking panel for the user displaying cards for: "Total Portfolio Value (π)", "AI-Generated Earnings Ready to Claim (π)", and "Average Portfolio APY (%)".
+- A clean table listing the user's active asset stakes and real-time yield accumulating.
+- A "Claim Pi Yield" button. When clicked, it triggers a beautiful success window featuring a **Social Share Card Overlay**. This card must display a shareable graphic: *"VestaShare AI Admin just deposited [X] π into my wallet! 🤖 Assets managed completely by AI. Invest your Pi inside Pi Browser."* Include a "Copy Share Text for Pi Chats & X" utility button.
+
+#### Tab D: Viral Referral Dashboard
+- A dedicated user acquisition section.
+- Displays the user's unique custom referral link text box (e.g., `vestashare.pi/@pioneer123`) with a one-click "Copy Link" button.
+- Displays dynamic performance tracker cards: "Total Pioneers Referred", "Pi Earned via Referral Commission (π)", and a milestone progress bar showing bonus yield tiers unlocked by inviting more friends to the ecosystem.
+
+#### Tab E: AI Admin Matrix (The 100% AI Admin Terminal)
+- A dedicated transparency page proving the app operates with zero human intervention.
+- Display global AI performance metrics: "AI Asset Curation Accuracy (99.4%)", "Total Autonomous Payouts Processed", and a live counting "Next Automated Yield Distribution Countdown" timer.
+- Include a simulated, scrolling dark-terminal console log feeding real-time updates (e.g., "[AI Agent-01]: Scanning global real estate markets...", "[AI Agent-02]: Recalculating crop yield APY averages...", "[AI Agent-03]: Automating micro-payout transactions to 14,200 active Pioneer wallets...").
+
+### 5. UI/UX Style Guidelines:
+- **Theme:** High-end dark mode interface. Utilize deep slate grays and rich obsidian blacks for canvas backgrounds, crisp white for text hierarchies, and neon indigo/electric purple accents to represent the autonomous AI engine, contrasted with emerald green or gold for financial yield metrics.
+- Ensure all charts, metrics, terminal feeds, and financial lists populate with realistic, dynamic placeholder numbers instead of generic lorem ipsum text strings.
